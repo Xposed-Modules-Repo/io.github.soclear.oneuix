@@ -29,6 +29,7 @@
 
 #### Android 系统
 
+- 软重启
 - 禁用每 72 小时验证锁屏密码
 - 修改“保持打开”应用的最大数量
 - 可以禁用系统的通知类别
@@ -36,6 +37,7 @@
 - 解除 FCM 网络限制
 - 拔出充电器时不亮屏
 - 全局禁用三星写作工具包
+- 解除截屏和录屏限制
 
 #### 系统 UI
 
@@ -49,7 +51,8 @@
 - 隐藏电池图标
 - 显示电量文字
 - 支持显示实时网速
-- 状态栏显示上传下载网速
+- 自定义网速布局、样式和单位
+- 设置网速显示阈值
 - 设置状态栏日期时间格式
 - 设置状态栏时间大小
 - 状态栏时间每秒更新
@@ -68,6 +71,7 @@
 - 隐藏快捷设置的 Smart View
 - 开启快捷设置 5G 磁贴
 - 开启沉浸模式快捷设置磁贴
+- 户外模式快捷设置磁贴
 - 隐藏快捷设置面板的媒体播放器 Bar
 - 隐藏快捷设置面板的附近设备和设备控制 Bar
 - 隐藏快捷设置面板的安全底部提示 Bar
@@ -88,9 +92,9 @@
 
 ##### 其他
 
-- 自定义关机菜单按钮
+- 自定义关机菜单按钮（包括软重启）
 - 禁用截图声音
-- 隐藏音乐应用的实时活动
+- 隐藏所选音乐应用的实时活动和媒体通知
 - 允许所有旋转角度
 - 自动展开通知
 
@@ -99,6 +103,7 @@
 - 开发者选项显示强制最大刷新率选项
 - 解锁户外模式
 - 显示更多电池信息
+- 自定义充电上限
 - 应用程序信息页面显示包信息
 - Wi-Fi 列表页显示当前连接速度
 - 支持任意字体
@@ -118,8 +123,19 @@
 - 显示相机的所有菜单（快门音、自动 HDR、Log、边框叠加水印）
 - 禁用相机过热检查
 
+#### Bixby
+
+- 解锁离线处理
+- 支持中文自定义唤醒短语
+- 放宽唤醒短语限制
+
+#### NFC
+
+- 支持 NFC 卡片黑名单和白名单
+
 #### 其他
 
+- 对所选应用隐藏截图行为
 - 去除应用商店的广告
 - 应用分身支持所有用户应用
 - 天气源设为中国天气
@@ -173,6 +189,7 @@
 
 #### Android System
 
+- Soft reboot
 - Disable PIN verification every 72 hours
 - Modify max number of 'Keep open' apps
 - Allow disabling system notification categories
@@ -180,6 +197,7 @@
 - Lift FCM network limit
 - Keep screen off when unplugged
 - Disable Samsung Writing Toolkit globally
+- Remove screenshot and screen recording restrictions
 
 #### System UI
 
@@ -193,7 +211,8 @@
 - Hide battery icon
 - Show battery level text
 - Support displaying real-time network speed
-- Show separate upload/download speeds in status bar
+- Customize network speed layout, style and units
+- Set network speed display threshold
 - Set status bar date and time format
 - Set status bar clock size
 - Update status bar clock every second
@@ -212,6 +231,7 @@
 - Hide Smart View in Quick Settings
 - Enable 5G Quick Settings tile
 - Enable Immersive mode Quick Settings tile
+- Outdoor mode Quick Settings tile
 - Hide Media Player bar in QS panel
 - Hide Nearby Devices and Device Control bar in QS panel
 - Hide Security footer bar in QS panel
@@ -232,9 +252,9 @@
 
 ##### Other
 
-- Customize power menu actions
+- Customize power menu actions (including soft reboot)
 - Disable screenshot sound
-- Hide ongoing activity for media apps
+- Hide ongoing media activity and media notifications for selected apps
 - Allow all rotation angles
 - Auto expand notifications
 
@@ -243,6 +263,7 @@
 - Show 'Force peak refresh rate' in Developer options
 - Unlock Outdoor mode
 - Show more battery info
+- Set a custom charging limit
 - Show package info on App Info page
 - Show current link speed in Wi-Fi list
 - Support any font
@@ -262,8 +283,19 @@
 - Show all camera menus (Shutter sound, Auto HDR, Log, Frame watermark)
 - Disable camera temperature check
 
+#### Bixby
+
+- Unlock offline processing
+- Support custom Chinese wake-up phrases
+- Relax wake-up phrase restrictions
+
+#### NFC
+
+- Support NFC card blacklist and whitelist
+
 #### Other
 
+- Hide screenshot activity from selected apps
 - Remove ads in Galaxy Store
 - Make all user apps available for app cloning
 - Set weather provider to China Weather
@@ -300,7 +332,7 @@
 
 or
 
-`/data/misc//apexdata/[UUID]/prefs/io.github.soclear.oneuix/preference.json`
+`/data/misc/apexdata/[UUID]/prefs/io.github.soclear.oneuix/preference.json`
 
 ### 🤝 Contributing
 
